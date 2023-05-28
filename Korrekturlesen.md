@@ -16,6 +16,7 @@ Hier sind die Sutta-Texte aufgeführt, die bisher korrekturgelesen wurden. Jeder
 | 2 |  |  |  |
 | 19 | A. |  |  |
 | 20 | A. |  |  |
+| 23 | W. |  |  |
 | 118 | O. |  |  |
 | 119 | O. |  |  |
 
@@ -34,9 +35,10 @@ Hier sind die Sutta-Texte aufgeführt, die bisher korrekturgelesen wurden. Jeder
 | 9 | A. |   |   |
 | 10 | A. |   |   |
 | 11 | A. |  |  |
-| 12 | A. |  |  |
+| 12 | A. | W. SN12.15 |  |
 | 13 |  |  |  |
 | 14 |  |  |  |
+| 47 | S. |  |  |
 
 #### Aṅguttara-Nikāya
 
@@ -44,7 +46,7 @@ Hier sind die Sutta-Texte aufgeführt, die bisher korrekturgelesen wurden. Jeder
 | :-----: | :-----: | :-----: | :-----: |
 | 1 | O. |   |   |
 | 2 | O. |   |   |
-| 3 | O. |   |   |
+| 3 | O. | W. AN3.70  |   |
 | 4 | O. … ⏳ |   |   |
 | 5 |   |   |   |
 | 6 |   |   |   |
