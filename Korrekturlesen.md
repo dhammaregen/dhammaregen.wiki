@@ -1,0 +1,68 @@
+### Korrekturlesen der Suttas
+
+Hier sind die Sutta-Texte aufgeführt, die bisher korrekturgelesen wurden. Jeder Text sollte wenigstens von zwei Muttersprachlern gelesen sein.
+
+#### Dīgha-Nikāya
+
+| Text | Korr. 1 | Korr. 2 | Korr. 3 |
+| :-----: | :-----: | :-----: | :-----: |
+| 1 |  |  |  |
+| 2 |  |  |  |
+| 16 | O. |  |  |
+
+#### Majjhima-Nikāya
+
+| 1 |  |  |  |
+| 2 |  |  |  |
+| 19 | A. |  |  |
+| 20 | A. |  |  |
+| 118 | O. |  |  |
+| 119 | O. |  |  |
+
+#### Saṁyutta-Nikāya
+
+| Text | Korr. 1 | Korr. 2 | Korr. 3 |
+| :-----: | :-----: | :-----: | :-----: |
+| 1 | A. |   |   |
+| 2 | A. |   |   |
+| 3 | A. |   |   |
+| 4 | A. |   |   |
+| 5 | A. |   |   |
+| 6 | A. |   |   |
+| 7 | A. |   |   |
+| 8 | A. |   |   |
+| 9 | A. |   |   |
+| 10 | A. |   |   |
+| 11 | A. |  |  |
+| 12 | A. |  |  |
+| 13 |  |  |  |
+| 14 |  |  |  |
+
+#### Aṅguttara-Nikāya
+
+| Text | Korr. 1 | Korr. 2 | Korr. 3 |
+| :-----: | :-----: | :-----: | :-----: |
+| 1 | O. |   |   |
+| 2 | O. |   |   |
+| 3 | O. |   |   |
+| 4 | O. … ⏳ |   |   |
+| 5 |   |   |   |
+| 6 |   |   |   |
+| 7 |   |   |   |
+| 8 |   |   |   |
+| 9 |   |   |   |
+| 10 |   |   |   |
+| 11 |   |   |   |
+
+#### Khuddaka-Nikāya
+
+| Text | Korr. 1 | Korr. 2 | Korr. 3 |
+| :-----: | :-----: | :-----: | :-----: |
+| Kp | O. |  |  |
+| Dhp |  |  |  |
+| Ud | O. |  |  |
+| Iti | O. |  |  |
+| Snp |  |  |  |
+| Thag |  |  |  |
+| Thig | O. |  |  |
+| Cp |  |  |  |
