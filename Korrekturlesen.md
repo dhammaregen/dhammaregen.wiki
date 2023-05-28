@@ -8,7 +8,7 @@ Hier sind die Sutta-Texte aufgeführt, die bisher korrekturgelesen wurden. Jeder
 | :-----: | :-----: | :-----: | :-----: |
 | 1 |  |  |  |
 | 2 |  |  |  |
-| 16 | O. | Saarland-Gruppe |  |
+| 16 | O. | Saarland-Gr. |  |
 
 #### Majjhima-Nikāya
 
