@@ -12,10 +12,13 @@ Hier sind die Sutta-Texte aufgeführt, die bisher korrekturgelesen wurden. Jeder
 
 #### Majjhima-Nikāya
 
+| Text | Korr. 1 | Korr. 2 | Korr. 3 |
+| :-----: | :-----: | :-----: | :-----: |
 | 1 |  |  |  |
 | 2 |  |  |  |
 | 19 | A. |  |  |
 | 20 | A. |  |  |
+| 23 | W. |  |  |
 | 118 | O. |  |  |
 | 119 | O. |  |  |
 
