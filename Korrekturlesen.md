@@ -42,6 +42,15 @@ Hier sind die Sutta-Texte aufgeführt, die bisher korrekturgelesen wurden. Jeder
 | 13 |  |  |  |
 | 14 |  |  |  |
 | 47 | S. |  |  |
+| 48 |  |  |  |
+| 49 |  |  |  |
+| 50 |  |  |  |
+| 51 |  |  |  |
+| 52 |  |  |  |
+| 53 |  |  |  |
+| 54 | O. |  |  |
+| 55 |  |  |  |
+| 56 |  |  |  |
 
 #### Aṅguttara-Nikāya
 
