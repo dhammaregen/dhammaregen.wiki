@@ -22,6 +22,7 @@ Hier sind die Sutta-Texte aufgeführt, die bisher korrekturgelesen wurden. Jeder
 | 23 | W. |  |  |
 | 118 | O. |  |  |
 | 119 | O. |  |  |
+| 143 | O. |  |  |
 
 #### Saṁyutta-Nikāya
 
