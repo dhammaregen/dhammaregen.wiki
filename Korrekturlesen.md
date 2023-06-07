@@ -44,6 +44,10 @@ Hier sind die Sutta-Texte aufgeführt, die bisher korrekturgelesen wurden. Jeder
 | 14 | A. |  |  |
 | 15 |  |  |  |
 | 16 |  |  |  |
+| 17 |  |  |  |
+| 18 |  |  |  |
+| 19 |  |  |  |
+| 20 |  |  |  |
 | 47 | S. |  |  |
 | 48 |  |  |  |
 | 49 |  |  |  |
