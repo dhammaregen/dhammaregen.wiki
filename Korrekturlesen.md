@@ -66,7 +66,7 @@ Hier sind die Sutta-Texte aufgeführt, die bisher korrekturgelesen wurden. Jeder
 | 1 | O. |   |   |
 | 2 | O. |   |   |
 | 3 | O. | W. AN3.70  |   |
-| 4 | O. … ⏳ |   |   |
+| 4 | O. |   |   |
 | 5 |   |   |   |
 | 6 |   |   |   |
 | 7 |   |   |   |
